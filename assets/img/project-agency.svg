@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840" role="img" aria-label="Digital agency website preview placeholder">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20193A"/>
+      <stop offset="1" stop-color="#100C20"/>
+    </linearGradient>
+    <linearGradient id="p3acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#B18CFF"/>
+    </linearGradient>
+    <radialGradient id="p3glow" cx="0.2" cy="0.8" r="0.6">
+      <stop offset="0" stop-color="#B18CFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#B18CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="840" fill="url(#p3bg)"/>
+  <rect width="1200" height="840" fill="url(#p3glow)"/>
+
+  <!-- big display heading -->
+  <rect x="90" y="120" width="620" height="44" rx="12" fill="rgba(255,255,255,0.85)"/>
+  <rect x="90" y="186" width="470" height="44" rx="12" fill="url(#p3acc)" opacity="0.85"/>
+  <rect x="90" y="252" width="540" height="44" rx="12" fill="rgba(255,255,255,0.35)"/>
+  <g fill="rgba(255,255,255,0.18)">
+    <rect x="90" y="340" width="380" height="12" rx="6"/>
+    <rect x="90" y="366" width="300" height="12" rx="6"/>
+  </g>
+  <rect x="90" y="416" width="176" height="52" rx="26" fill="url(#p3acc)"/>
+
+  <!-- rotating badge -->
+  <g transform="translate(960 230)">
+    <circle r="140" fill="none" stroke="rgba(255,255,255,0.12)"/>
+    <circle r="96" fill="rgba(139,92,246,0.18)" stroke="rgba(177,140,255,0.4)"/>
+    <path d="M-30 0 L0 -30 L30 0 L0 30 Z" fill="#B18CFF"/>
+  </g>
+
+  <!-- services grid -->
+  <g>
+    <rect x="90" y="530" width="250" height="180" rx="20" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="130" cy="572" r="18" fill="rgba(139,92,246,0.35)"/>
+    <rect x="114" y="618" width="150" height="16" rx="8" fill="rgba(255,255,255,0.5)"/>
+    <rect x="114" y="648" width="190" height="10" rx="5" fill="rgba(255,255,255,0.18)"/>
+    <rect x="114" y="668" width="140" height="10" rx="5" fill="rgba(255,255,255,0.18)"/>
+  </g>
+  <g>
+    <rect x="365" y="530" width="250" height="180" rx="20" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="405" cy="572" r="18" fill="rgba(139,92,246,0.35)"/>
+    <rect x="389" y="618" width="150" height="16" rx="8" fill="rgba(255,255,255,0.5)"/>
+    <rect x="389" y="648" width="190" height="10" rx="5" fill="rgba(255,255,255,0.18)"/>
+    <rect x="389" y="668" width="140" height="10" rx="5" fill="rgba(255,255,255,0.18)"/>
+  </g>
+  <g>
+    <rect x="640" y="530" width="250" height="180" rx="20" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="680" cy="572" r="18" fill="rgba(139,92,246,0.35)"/>
+    <rect x="664" y="618" width="150" height="16" rx="8" fill="rgba(255,255,255,0.5)"/>
+    <rect x="664" y="648" width="190" height="10" rx="5" fill="rgba(255,255,255,0.18)"/>
+    <rect x="664" y="668" width="140" height="10" rx="5" fill="rgba(255,255,255,0.18)"/>
+  </g>
+  <g>
+    <rect x="915" y="530" width="195" height="180" rx="20" fill="url(#p3acc)" opacity="0.2" stroke="rgba(177,140,255,0.45)"/>
+    <rect x="945" y="600" width="110" height="16" rx="8" fill="rgba(255,255,255,0.6)"/>
+    <rect x="945" y="630" width="140" height="10" rx="5" fill="rgba(255,255,255,0.28)"/>
+  </g>
+  <text x="600" y="786" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="18" fill="rgba(255,255,255,0.3)" letter-spacing="2">PROJECT PREVIEW PLACEHOLDER</text>
+</svg>

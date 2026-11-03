@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840" role="img" aria-label="Personal portfolio website preview placeholder">
+  <defs>
+    <linearGradient id="p1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D1733"/>
+      <stop offset="1" stop-color="#120E22"/>
+    </linearGradient>
+    <linearGradient id="p1acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#B18CFF"/>
+    </linearGradient>
+    <radialGradient id="p1glow" cx="0.78" cy="0.22" r="0.55">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="840" fill="url(#p1bg)"/>
+  <rect width="1200" height="840" fill="url(#p1glow)"/>
+
+  <!-- nav bar -->
+  <rect x="120" y="70" width="960" height="68" rx="34" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="168" cy="104" r="9" fill="url(#p1acc)"/>
+  <rect x="190" y="97" width="74" height="14" rx="7" fill="rgba(255,255,255,0.55)"/>
+  <g fill="rgba(255,255,255,0.3)">
+    <rect x="470" y="98" width="48" height="12" rx="6"/>
+    <rect x="536" y="98" width="52" height="12" rx="6"/>
+    <rect x="606" y="98" width="58" height="12" rx="6"/>
+    <rect x="682" y="98" width="46" height="12" rx="6"/>
+  </g>
+  <rect x="908" y="86" width="132" height="36" rx="18" fill="url(#p1acc)" opacity="0.85"/>
+
+  <!-- hero text -->
+  <rect x="120" y="230" width="190" height="34" rx="17" fill="rgba(139,92,246,0.18)" stroke="rgba(177,140,255,0.4)"/>
+  <rect x="120" y="300" width="430" height="34" rx="10" fill="rgba(255,255,255,0.82)"/>
+  <rect x="120" y="352" width="500" height="34" rx="10" fill="rgba(255,255,255,0.68)"/>
+  <rect x="120" y="404" width="330" height="34" rx="10" fill="url(#p1acc)" opacity="0.8"/>
+  <g fill="rgba(255,255,255,0.2)">
+    <rect x="120" y="474" width="420" height="12" rx="6"/>
+    <rect x="120" y="500" width="360" height="12" rx="6"/>
+  </g>
+  <rect x="120" y="552" width="158" height="48" rx="24" fill="url(#p1acc)"/>
+  <rect x="296" y="552" width="174" height="48" rx="24" fill="none" stroke="rgba(255,255,255,0.3)"/>
+
+  <!-- hero visual -->
+  <g fill="none" stroke="rgba(255,255,255,0.12)">
+    <circle cx="880" cy="430" r="210"/>
+    <circle cx="880" cy="430" r="160"/>
+  </g>
+  <circle cx="880" cy="430" r="130" fill="rgba(139,92,246,0.22)" stroke="rgba(177,140,255,0.45)"/>
+  <circle cx="880" cy="398" r="44" fill="rgba(255,255,255,0.4)"/>
+  <path d="M880 452c44 0 78 28 86 72H794c8-44 42-72 86-72Z" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="1070" cy="330" r="12" fill="#B18CFF"/>
+  <circle cx="700" cy="540" r="9" fill="#8B5CF6"/>
+
+  <!-- marquee strip -->
+  <rect x="0" y="712" width="1200" height="64" fill="rgba(139,92,246,0.14)"/>
+  <g fill="rgba(255,255,255,0.3)">
+    <rect x="80" y="737" width="110" height="14" rx="7"/>
+    <rect x="230" y="737" width="150" height="14" rx="7"/>
+    <rect x="420" y="737" width="90" height="14" rx="7"/>
+    <rect x="550" y="737" width="130" height="14" rx="7"/>
+    <rect x="720" y="737" width="104" height="14" rx="7"/>
+    <rect x="864" y="737" width="146" height="14" rx="7"/>
+    <rect x="1050" y="737" width="80" height="14" rx="7"/>
+  </g>
+  <text x="600" y="812" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="18" fill="rgba(255,255,255,0.3)" letter-spacing="2">PROJECT PREVIEW PLACEHOLDER</text>
+</svg>

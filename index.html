@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.remove('no-js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100D1C">
+
+<title>Sahil Faruk Shaikh — UI/UX Designer &amp; Frontend Developer</title>
+<meta name="description" content="Portfolio of Sahil Faruk Shaikh, a UI/UX Designer and Frontend Developer based in India. I design meaningful digital experiences and build clean, responsive, user-friendly websites.">
+<meta name="author" content="Sahil Faruk Shaikh">
+<meta name="keywords" content="Sahil Faruk Shaikh, UI/UX Designer, Frontend Developer, Figma, HTML, CSS, JavaScript, Portfolio, India">
+<link rel="canonical" href="https://example.com/">
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sahil Faruk Shaikh — UI/UX Designer &amp; Frontend Developer">
+<meta property="og:description" content="I design meaningful digital experiences and transform creative ideas into clean, responsive, and user-friendly websites.">
+<meta property="og:image" content="assets/img/project-portfolio.jpg">
+<meta property="og:url" content="https://example.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sahil Faruk Shaikh — UI/UX Designer &amp; Frontend Developer">
+<meta name="twitter:description" content="I design meaningful digital experiences and build clean, responsive, user-friendly websites.">
+<meta name="twitter:image" content="assets/img/project-portfolio.jpg">
+
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="apple-touch-icon" href="assets/img/favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sahil Faruk Shaikh",
+  "jobTitle": "UI/UX Designer & Frontend Developer",
+  "address": { "@type": "PostalAddress", "addressCountry": "India" },
+  "knowsAbout": ["UI/UX Design", "Figma", "Frontend Development", "HTML", "CSS", "JavaScript", "Responsive Design"]
+}
+</script>
+</head>
+
+<body>
+
+<!-- ══════════════ PRELOADER ══════════════ -->
+<div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading portfolio">
+  <div class="preloader__inner">
+    <div class="preloader__mark" aria-hidden="true">
+      <span class="preloader__spark">&#10022;</span>
+      <svg class="preloader__ring" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="54" />
+      </svg>
+    </div>
+    <p class="preloader__name">Sahil Faruk Shaikh</p>
+    <div class="preloader__bar"><span id="preloaderBar"></span></div>
+    <p class="preloader__pct"><span id="preloaderPct">0</span>%</p>
+  </div>
+</div>
+
+<!-- ══════════════ CUSTOM CURSOR ══════════════ -->
+<div class="cursor" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-ring__label"></span></div>
+
+<!-- ══════════════ AMBIENT BACKGROUND ══════════════ -->
+<div class="ambient" aria-hidden="true">
+  <span class="ambient__orb ambient__orb--1"></span>
+  <span class="ambient__orb ambient__orb--2"></span>
+  <span class="ambient__orb ambient__orb--3"></span>
+  <div class="ambient__grid"></div>
+  <canvas class="ambient__particles" id="particles"></canvas>
+</div>
+
+<a class="skip-link" href="#hero">Skip to main content</a>
+
+<!-- ══════════════ NAVIGATION ══════════════ -->
+<header class="nav-wrap" id="navWrap">
+  <nav class="nav glass" aria-label="Primary">
+    <a class="nav__logo" href="#hero" aria-label="Sahil — back to top">
+      <span class="nav__logo-spark" aria-hidden="true">&#10022;</span>
+      <span class="nav__logo-text">Sahil<span class="dot">.</span></span>
+    </a>
+
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#hero" class="nav__link is-active">Home</a></li>
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#skills" class="nav__link">Skills</a></li>
+      <li><a href="#projects" class="nav__link">Projects</a></li>
+      <li><a href="#journey" class="nav__link">Experience</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+      <li class="nav__indicator" id="navIndicator" aria-hidden="true"></li>
+    </ul>
+
+    <a href="#contact" class="btn btn--primary btn--sm nav__cta">Let's Talk</a>
+
+    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav class="mobile-menu__inner" aria-label="Mobile">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#process">Process</a>
+    <a href="#journey">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="btn btn--primary mobile-menu__cta">Let's Talk</a>
+    <div class="mobile-menu__socials">
+      <!-- SOCIAL: replace href with your profile URL -->
+      <a href="#" aria-label="LinkedIn" data-placeholder-link>in</a>
+      <a href="#" aria-label="GitHub" data-placeholder-link>gh</a>
+      <a href="#" aria-label="Behance" data-placeholder-link>be</a>
+      <a href="#" aria-label="Instagram" data-placeholder-link>ig</a>
+    </div>
+  </nav>
+</div>
+
+<main>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero" id="hero">
+  <div class="container hero__grid">
+
+    <div class="hero__copy">
+      <span class="badge reveal" data-reveal-delay="0">
+        <span class="badge__pulse" aria-hidden="true"></span>
+        <span aria-hidden="true">&#10022;</span> Available for Opportunities
+      </span>
+
+      <h1 class="hero__title">
+        <span class="reveal line" data-reveal-delay="60">Hey, I'm Sahil,</span>
+        <span class="reveal line" data-reveal-delay="120">UI/UX Designer &amp;</span>
+        <span class="reveal line grad" data-reveal-delay="180">Frontend Developer.</span>
+      </h1>
+
+      <p class="hero__lead reveal" data-reveal-delay="240">
+        I design meaningful digital experiences and transform creative ideas into
+        clean, responsive, and user-friendly websites.
+      </p>
+
+      <div class="hero__actions reveal" data-reveal-delay="300">
+        <a href="#contact" class="btn btn--primary">
+          Let's Talk
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12m0 0-5-5m5 5-5 5"/></svg>
+        </a>
+        <a href="#projects" class="btn btn--ghost">
+          Explore My Work
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v12m0 0-5-5m5 5 5-5"/></svg>
+        </a>
+      </div>
+
+      <div class="hero__meta reveal" data-reveal-delay="360">
+        <span class="hero__meta-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          India
+        </span>
+        <span class="hero__meta-sep" aria-hidden="true"></span>
+        <span class="hero__meta-item">
+          <span class="status-dot" aria-hidden="true"></span>
+          Currently open to opportunities
+        </span>
+      </div>
+
+      <ul class="socials reveal" data-reveal-delay="420" aria-label="Social profiles">
+        <!-- SOCIAL: replace each href with your real profile URL -->
+        <li><a href="#" aria-label="LinkedIn" data-cursor="LinkedIn" data-placeholder-link>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05A4.2 4.2 0 0 1 17.5 8.7c3 0 3.5 1.95 3.5 4.5V21h-4v-6.3c0-1.5-.03-3.45-2.1-3.45-2.1 0-2.4 1.64-2.4 3.34V21h-3.5V9Z" fill="currentColor" stroke="none"/></svg>
+        </a></li>
+        <li><a href="#" aria-label="GitHub" data-cursor="GitHub" data-placeholder-link>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.35 4.7-4.58 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor" stroke="none"/></svg>
+        </a></li>
+        <li><a href="#" aria-label="Behance" data-cursor="Behance" data-placeholder-link>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6.3c2.6 0 4 1.1 4 3.1 0 1.3-.66 2.2-1.8 2.7 1.5.42 2.4 1.5 2.4 3.1 0 2.3-1.7 3.6-4.5 3.6H2V5Zm3 4.9h2.6c1 0 1.6-.45 1.6-1.3S8.6 7.4 7.6 7.4H5v2.5Zm0 5.2h2.9c1.2 0 1.8-.5 1.8-1.5s-.63-1.5-1.86-1.5H5v3Zm12.9-7.2c2.7 0 4.3 1.9 4.3 4.7v.7h-6.1c.1 1.3.9 2.1 2.1 2.1.86 0 1.5-.36 1.8-1h2.1c-.42 1.8-1.9 2.9-3.9 2.9-2.7 0-4.4-1.8-4.4-4.7 0-2.8 1.7-4.7 4.1-4.7Zm-1.8 3.8h3.8c-.15-1.1-.84-1.8-1.9-1.8-1 0-1.7.66-1.9 1.8ZM15.5 5.3h5.3v1.5h-5.3V5.3Z" fill="currentColor" stroke="none"/></svg>
+        </a></li>
+        <li><a href="#" aria-label="Instagram" data-cursor="Instagram" data-placeholder-link>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </a></li>
+      </ul>
+    </div>
+
+    <div class="hero__visual reveal" data-reveal-delay="200">
+      <div class="hero__stage">
+        <span class="hero__halo" aria-hidden="true"></span>
+        <span class="hero__ring hero__ring--outer" aria-hidden="true"></span>
+        <span class="hero__ring hero__ring--mid" aria-hidden="true"></span>
+
+        <div class="hero__orbit" aria-hidden="true">
+          <span class="hero__orbit-node hero__orbit-node--a"></span>
+          <span class="hero__orbit-node hero__orbit-node--b"></span>
+        </div>
+
+        <figure class="hero__portrait">
+          <img src="assets/img/portrait.jpg" alt="Portrait of Sahil Faruk Shaikh" width="960" height="1280" fetchpriority="high" decoding="async">
+        </figure>
+
+        <!-- floating UI chips -->
+        <div class="chip chip--figma glass" aria-hidden="true">
+          <span class="chip__icon">&#9634;</span>
+          <span><strong>Figma</strong><em>Design systems</em></span>
+        </div>
+        <div class="chip chip--code glass" aria-hidden="true">
+          <span class="chip__icon">&lt;/&gt;</span>
+          <span><strong>Frontend</strong><em>HTML · CSS · JS</em></span>
+        </div>
+        <div class="chip chip--status glass" aria-hidden="true">
+          <span class="status-dot"></span>
+          <span><strong>Open to work</strong><em>Fresher · India</em></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+    <span class="scroll-cue__track"><span class="scroll-cue__thumb"></span></span>
+    <span class="scroll-cue__text">Scroll</span>
+  </a>
+</section>
+
+<!-- ══════════════ MARQUEE ══════════════ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <div class="marquee__group">
+      <span>UI/UX Design</span><i>&#10022;</i>
+      <span>Frontend Development</span><i>&#10022;</i>
+      <span>Figma</span><i>&#10022;</i>
+      <span>HTML &amp; CSS</span><i>&#10022;</i>
+      <span>JavaScript</span><i>&#10022;</i>
+      <span>Responsive Design</span><i>&#10022;</i>
+      <span>Prototyping</span><i>&#10022;</i>
+      <span>Wireframing</span><i>&#10022;</i>
+    </div>
+    <div class="marquee__group">
+      <span>UI/UX Design</span><i>&#10022;</i>
+      <span>Frontend Development</span><i>&#10022;</i>
+      <span>Figma</span><i>&#10022;</i>
+      <span>HTML &amp; CSS</span><i>&#10022;</i>
+      <span>JavaScript</span><i>&#10022;</i>
+      <span>Responsive Design</span><i>&#10022;</i>
+      <span>Prototyping</span><i>&#10022;</i>
+      <span>Wireframing</span><i>&#10022;</i>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about__grid">
+
+      <div class="about__media reveal">
+        <div class="about__frame">
+          <img src="assets/img/about.jpg" alt="Portrait of Sahil Faruk Shaikh" width="963" height="1280" loading="lazy" decoding="async">
+          <span class="about__frame-glow" aria-hidden="true"></span>
+        </div>
+        <div class="about__badge glass">
+          <strong>2025</strong>
+          <span>B.Tech CSE<br>Graduate</span>
+        </div>
+      </div>
+
+      <div class="about__content">
+        <p class="eyebrow reveal"><span aria-hidden="true">&#10022;</span> About Me</p>
+        <h2 class="h2 reveal" data-reveal-delay="60">
+          Designing with purpose.<br>
+          <span class="grad">Developing with passion.</span>
+        </h2>
+
+        <div class="about__text reveal" data-reveal-delay="120">
+          <p>I'm Sahil Faruk Shaikh, an aspiring UI/UX Designer and Frontend Developer who enjoys creating digital experiences that are simple, meaningful, and visually engaging.</p>
+          <p>I enjoy understanding user needs, solving design problems, building clean interfaces, and continuously improving my skills.</p>
+          <p>My approach combines creativity with practical frontend knowledge to create designs that look great and work smoothly across different devices.</p>
+        </div>
+
+        <div class="about__actions reveal" data-reveal-delay="180">
+          <!-- RESUME: drop your PDF at assets/files/Sahil-Faruk-Shaikh-Resume.pdf -->
+          <a href="assets/files/Sahil-Faruk-Shaikh-Resume.pdf" class="btn btn--primary" download>
+            Download Resume
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+          </a>
+          <a href="#contact" class="btn btn--ghost">Let's Connect</a>
+        </div>
+
+        <ul class="about__cards">
+          <li class="info-card glass reveal" data-reveal-delay="220">
+            <span class="info-card__value">Fresher</span>
+            <span class="info-card__label">Career Status</span>
+          </li>
+          <li class="info-card glass reveal" data-reveal-delay="280">
+            <span class="info-card__value">3</span>
+            <span class="info-card__label">Featured Projects</span>
+          </li>
+          <li class="info-card glass reveal" data-reveal-delay="340">
+            <span class="info-card__value">UI/UX&nbsp;+&nbsp;Frontend</span>
+            <span class="info-card__label">Areas of Focus</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SKILLS ══════════════ -->
+<section class="section skills" id="skills">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow reveal"><span aria-hidden="true">&#10022;</span> My Specialties</p>
+      <h2 class="h2 reveal" data-reveal-delay="60">What I bring to a <span class="grad">product team</span></h2>
+      <p class="section-head__lead reveal" data-reveal-delay="120">A blend of design thinking and hands-on frontend skills — the areas I keep practising and improving.</p>
+    </header>
+
+    <ul class="skill-grid">
+
+      <li class="skill-card glass reveal" data-reveal-delay="0" data-cursor="UI/UX">
+        <span class="skill-card__glow" aria-hidden="true"></span>
+        <span class="skill-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+        </span>
+        <h3>UI/UX Design</h3>
+        <p>Turning user needs and business goals into interfaces that feel obvious to use.</p>
+        <ul class="tags">
+          <li>User Research</li><li>User Personas</li><li>User Journey Mapping</li>
+          <li>Wireframing</li><li>Prototyping</li><li>Usability Testing</li>
+        </ul>
+      </li>
+
+      <li class="skill-card glass reveal" data-reveal-delay="60" data-cursor="Figma">
+        <span class="skill-card__glow" aria-hidden="true"></span>
+        <span class="skill-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="4" y="3" width="7" height="6" rx="3"/><rect x="4" y="9" width="7" height="6" rx="3"/><rect x="4" y="15" width="7" height="6" rx="3"/><rect x="11" y="3" width="7" height="6" rx="3"/><circle cx="14.5" cy="12" r="3.5"/></svg>
+        </span>
+        <h3>Figma &amp; Design Systems</h3>
+        <p>Building reusable, scalable component libraries instead of one-off screens.</p>
+        <ul class="tags">
+          <li>Figma</li><li>Auto Layout</li><li>Components</li>
+          <li>Variants</li><li>Design Systems</li><li>Interactive Prototypes</li>
+        </ul>
+      </li>
+
+      <li class="skill-card glass reveal" data-reveal-delay="120" data-cursor="Code">
+        <span class="skill-card__glow" aria-hidden="true"></span>
+        <span class="skill-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-13-4 16"/></svg>
+        </span>
+        <h3>Frontend Development</h3>
+        <p>Translating designs into semantic, accessible markup that holds up on real devices.</p>
+        <ul class="tags">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+          <li>Responsive Design</li><li>CSS Flexbox</li><li>CSS Grid</li>
+        </ul>
+      </li>
+
+      <li class="skill-card glass reveal" data-reveal-delay="180" data-cursor="Visual">
+        <span class="skill-card__glow" aria-hidden="true"></span>
+        <span class="skill-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="9" cy="9.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="15" cy="9.5" r="1.4" fill="currentColor" stroke="none"/><circle cx="10.5" cy="15" r="1.4" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <h3>Visual Design</h3>
+        <p>Using type, colour and space deliberately so the eye lands where it should.</p>
+        <ul class="tags">
+          <li>Color Theory</li><li>Typography</li><li>Layout Design</li>
+          <li>Visual Hierarchy</li><li>Spacing Systems</li>
+        </ul>
+      </li>
+
+      <li class="skill-card glass reveal" data-reveal-delay="240" data-cursor="Web">
+        <span class="skill-card__glow" aria-hidden="true"></span>
+        <span class="skill-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 9h18M8 22h8"/></svg>
+        </span>
+        <h3>Web Design</h3>
+        <p>Designing pages that guide a visitor from first scroll to a clear next step.</p>
+        <ul class="tags">
+          <li>Landing Pages</li><li>Website Design</li>
+          <li>Responsive Interfaces</li><li>Dashboard Design</li>
+        </ul>
+      </li>
+
+      <li class="skill-card glass reveal" data-reveal-delay="300" data-cursor="More">
+        <span class="skill-card__glow" aria-hidden="true"></span>
+        <span class="skill-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3l2.6 6.3L21 12l-6.4 2.7L12 21l-2.6-6.3L3 12l6.4-2.7L12 3Z"/></svg>
+        </span>
+        <h3>Additional Skills</h3>
+        <p>The supporting toolkit that keeps day-to-day work organised and shippable.</p>
+        <ul class="tags">
+          <li>Git &amp; GitHub</li><li>SQL Fundamentals</li>
+          <li>VS Code</li><li>Basic SEO</li>
+        </ul>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+<!-- ══════════════ PROJECTS ══════════════ -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow reveal"><span aria-hidden="true">&#10022;</span> Featured Work</p>
+      <h2 class="h2 reveal" data-reveal-delay="60">Selected <span class="grad">Projects</span></h2>
+      <p class="section-head__lead reveal" data-reveal-delay="120">A collection of ideas transformed into meaningful digital experiences.</p>
+    </header>
+
+    <!-- PROJECT 01 -->
+    <article class="project reveal">
+      <div class="project__media" data-cursor="View">
+        <span class="project__index" aria-hidden="true">01</span>
+        <img src="assets/img/project-portfolio.jpg" alt="Preview of the personal portfolio website project" width="1448" height="1086" loading="lazy" decoding="async">
+        <span class="project__sheen" aria-hidden="true"></span>
+      </div>
+      <div class="project__body">
+        <p class="project__cat">Personal Branding / UI/UX Design</p>
+        <h3 class="project__title">Personal Portfolio Website</h3>
+        <p class="project__desc">A personal portfolio designed to showcase my design approach, skills, creative work, and professional journey through a clean and modern digital experience.</p>
+        <ul class="project__points">
+          <li>Modern visual identity</li>
+          <li>Responsive layouts</li>
+          <li>Dark-themed interface</li>
+          <li>Interactive elements</li>
+        </ul>
+        <dl class="project__meta">
+          <div><dt>My Role</dt><dd>UI/UX Design &amp; Frontend Development</dd></div>
+          <div><dt>Tools</dt><dd>Figma · HTML · CSS · JavaScript</dd></div>
+        </dl>
+        <div class="project__actions">
+          <!-- LINK: replace "#" with the live project URL when available -->
+          <a href="#" class="btn btn--primary btn--sm" data-placeholder-link>View Project
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7m0 0h-7m7 0v7"/></svg>
+          </a>
+          <a href="#" class="btn btn--ghost btn--sm" data-placeholder-link>View Case Study</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 02 (reversed) -->
+    <article class="project project--reverse reveal">
+      <div class="project__media" data-cursor="View">
+        <span class="project__index" aria-hidden="true">02</span>
+        <img src="assets/img/project-real-estate.jpg" alt="Preview of the real estate website concept" width="1448" height="1086" loading="lazy" decoding="async">
+        <span class="project__sheen" aria-hidden="true"></span>
+      </div>
+      <div class="project__body">
+        <p class="project__cat">Website UI/UX Design</p>
+        <h3 class="project__title">Real Estate Website</h3>
+        <p class="project__desc">A real estate website concept focused on making property discovery easier through organized property listings, clear information, attractive visuals, and intuitive navigation.</p>
+        <ul class="project__points">
+          <li>Property listing cards</li>
+          <li>Property details</li>
+          <li>Search and filter interface</li>
+          <li>Featured properties</li>
+          <li>Contact and enquiry sections</li>
+        </ul>
+        <dl class="project__meta">
+          <div><dt>My Role</dt><dd>Research, Wireframes &amp; UI Design</dd></div>
+          <div><dt>Tools</dt><dd>Figma · UI/UX Design · Wireframing · Prototyping</dd></div>
+        </dl>
+        <div class="project__actions">
+          <a href="#" class="btn btn--primary btn--sm" data-placeholder-link>View Project
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7m0 0h-7m7 0v7"/></svg>
+          </a>
+          <a href="#" class="btn btn--ghost btn--sm" data-placeholder-link>View Case Study</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 03 -->
+    <article class="project reveal">
+      <div class="project__media" data-cursor="View">
+        <span class="project__index" aria-hidden="true">03</span>
+        <img src="assets/img/project-agency.jpg" alt="Preview of the digital agency website concept" width="1448" height="1086" loading="lazy" decoding="async">
+        <span class="project__sheen" aria-hidden="true"></span>
+      </div>
+      <div class="project__body">
+        <p class="project__cat">Creative Agency / Web Design</p>
+        <h3 class="project__title">Digital Agency Website</h3>
+        <p class="project__desc">A modern digital agency website concept designed to communicate creative services, build brand credibility, and guide visitors towards business enquiries.</p>
+        <ul class="project__points">
+          <li>Agency introduction</li>
+          <li>Services section</li>
+          <li>Creative portfolio</li>
+          <li>Client testimonials</li>
+          <li>Contact section</li>
+        </ul>
+        <dl class="project__meta">
+          <div><dt>My Role</dt><dd>Concept, Layout &amp; Visual Design</dd></div>
+          <div><dt>Tools</dt><dd>Figma · UI Design · Responsive Layouts</dd></div>
+        </dl>
+        <div class="project__actions">
+          <a href="#" class="btn btn--primary btn--sm" data-placeholder-link>View Project
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7m0 0h-7m7 0v7"/></svg>
+          </a>
+          <a href="#" class="btn btn--ghost btn--sm" data-placeholder-link>View Case Study</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ══════════════ PROCESS ══════════════ -->
+<section class="section process" id="process">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow reveal"><span aria-hidden="true">&#10022;</span> My Design Process</p>
+      <h2 class="h2 reveal" data-reveal-delay="60">From Idea to <span class="grad">Experience</span></h2>
+      <p class="section-head__lead reveal" data-reveal-delay="120">The workflow I follow to keep design decisions grounded in real needs.</p>
+    </header>
+
+    <ol class="process__list">
+      <li class="step reveal" data-reveal-delay="0">
+        <span class="step__node" aria-hidden="true"><em>01</em></span>
+        <div class="step__card glass">
+          <h3>Understand</h3>
+          <p>Research the problem, target audience, business goals, and user requirements.</p>
+        </div>
+      </li>
+      <li class="step reveal" data-reveal-delay="60">
+        <span class="step__node" aria-hidden="true"><em>02</em></span>
+        <div class="step__card glass">
+          <h3>Discover</h3>
+          <p>Study user needs, identify pain points, and explore possible solutions.</p>
+        </div>
+      </li>
+      <li class="step reveal" data-reveal-delay="120">
+        <span class="step__node" aria-hidden="true"><em>03</em></span>
+        <div class="step__card glass">
+          <h3>Wireframe</h3>
+          <p>Create low-fidelity layouts and establish the structure of the interface.</p>
+        </div>
+      </li>
+      <li class="step reveal" data-reveal-delay="180">
+        <span class="step__node" aria-hidden="true"><em>04</em></span>
+        <div class="step__card glass">
+          <h3>Design &amp; Prototype</h3>
+          <p>Develop high-fidelity UI designs, components, and interactive prototypes in Figma.</p>
+        </div>
+      </li>
+      <li class="step reveal" data-reveal-delay="240">
+        <span class="step__node" aria-hidden="true"><em>05</em></span>
+        <div class="step__card glass">
+          <h3>Test &amp; Improve</h3>
+          <p>Review usability, collect feedback, and refine the design experience.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ══════════════ TOOLS ══════════════ -->
+<section class="section tools" id="tools">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow reveal"><span aria-hidden="true">&#10022;</span> Tools &amp; Technologies</p>
+      <h2 class="h2 reveal" data-reveal-delay="60">The <span class="grad">stack</span> I work in</h2>
+    </header>
+
+    <ul class="tool-grid">
+      <li class="tool glass reveal" data-reveal-delay="0">
+        <span class="tool__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="5" y="2" width="7" height="6.6" rx="3.3"/><rect x="5" y="8.6" width="7" height="6.6" rx="3.3"/><rect x="5" y="15.2" width="7" height="6.6" rx="3.3"/><rect x="12" y="2" width="7" height="6.6" rx="3.3"/><circle cx="15.5" cy="11.9" r="3.3"/></svg>
+        </span>
+        <span class="tool__name">Figma</span>
+      </li>
+      <li class="tool glass reveal" data-reveal-delay="40">
+        <span class="tool__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3h16l-1.5 16.5L12 21.5l-6.5-2L4 3Z"/><path d="M8 8h8l-.4 4.5L12 13.6l-3.2-.9"/></svg></span>
+        <span class="tool__name">HTML5</span>
+      </li>
+      <li class="tool glass reveal" data-reveal-delay="80">
+        <span class="tool__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3h16l-1.5 16.5L12 21.5l-6.5-2L4 3Z"/><path d="M16 8H8.6l.3 3h6.6l-.5 4.4L12 16.3l-2.7-.8"/></svg></span>
+        <span class="tool__name">CSS3</span>
+      </li>
+      <li class="tool glass reveal" data-reveal-delay="120">
+        <span class="tool__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M10 11v5.2c0 1.1-1.6 1.3-2.2.3M14 16.6c.6.7 2.6.9 2.9-.6.3-1.4-2.6-1.3-2.6-2.9 0-1.3 1.9-1.7 2.6-.6"/></svg></span>
+        <span class="tool__name">JavaScript</span>
+      </li>
+      <li class="tool glass reveal" data-reveal-delay="160">
+        <span class="tool__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.35 4.7-4.58 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor" stroke="none"/></svg></span>
+        <span class="tool__name">GitHub</span>
+      </li>
+      <li class="tool glass reveal" data-reveal-delay="200">
+        <span class="tool__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 3 8 11 4.5 8.3 3 9.6 6 12l-3 2.4 1.5 1.3L8 13l9 8 4-1.8V4.8L17 3Zm0 4.4v9.2L11.5 12 17 7.4Z" fill="currentColor" stroke="none"/></svg></span>
+        <span class="tool__name">VS Code</span>
+      </li>
+      <li class="tool glass reveal" data-reveal-delay="240">
+        <span class="tool__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3.2"/><path d="M4.5 6v12c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2V6M4.5 12c0 1.8 3.4 3.2 7.5 3.2s7.5-1.4 7.5-3.2"/></svg></span>
+        <span class="tool__name">SQL</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══════════════ JOURNEY / EXPERIENCE ══════════════ -->
+<section class="section journey" id="journey">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow reveal"><span aria-hidden="true">&#10022;</span> Experience &amp; Learning</p>
+      <h2 class="h2 reveal" data-reveal-delay="60">My <span class="grad">Journey</span></h2>
+      <p class="section-head__lead reveal" data-reveal-delay="120">I'm at the start of my professional career — here's the path so far, told honestly.</p>
+    </header>
+
+    <ol class="timeline">
+      <li class="timeline__item reveal">
+        <span class="timeline__dot" aria-hidden="true"></span>
+        <div class="timeline__card glass">
+          <p class="timeline__when">Completed 2025</p>
+          <h3>B.Tech in Computer Science &amp; Engineering</h3>
+          <p>Graduated with a computer science foundation covering programming, databases and web technologies.</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal" data-reveal-delay="60">
+        <span class="timeline__dot" aria-hidden="true"></span>
+        <div class="timeline__card glass">
+          <p class="timeline__when">Ongoing</p>
+          <h3>Independent UI/UX Design Practice</h3>
+          <p>Self-directed practice in Figma — wireframing, prototyping and building reusable component sets.</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal" data-reveal-delay="120">
+        <span class="timeline__dot" aria-hidden="true"></span>
+        <div class="timeline__card glass">
+          <p class="timeline__when">Ongoing</p>
+          <h3>Frontend Development Learning</h3>
+          <p>Deepening HTML, CSS and JavaScript — responsive layouts, accessibility and clean, maintainable markup.</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal" data-reveal-delay="180">
+        <span class="timeline__dot" aria-hidden="true"></span>
+        <div class="timeline__card glass">
+          <p class="timeline__when">Ongoing</p>
+          <h3>Personal &amp; Concept-Based Projects</h3>
+          <p>Designing and building self-initiated concepts to practise solving real interface problems end to end.</p>
+        </div>
+      </li>
+      <li class="timeline__item reveal" data-reveal-delay="240">
+        <span class="timeline__dot" aria-hidden="true"></span>
+        <div class="timeline__card glass">
+          <p class="timeline__when">Continuous</p>
+          <h3>Continuous Learning &amp; Portfolio Development</h3>
+          <p>Studying design systems and frontend patterns, and refining this portfolio as the work grows.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ══════════════ TESTIMONIALS ══════════════ -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow reveal"><span aria-hidden="true">&#10022;</span> Testimonials</p>
+      <h2 class="h2 reveal" data-reveal-delay="60">Words from <span class="grad">people I work with</span></h2>
+      <p class="section-head__lead reveal" data-reveal-delay="120">
+         Every collaboration has a story. Explore the thoughts and experiences
+  of people who have been part of my creative journey.
+      </p>
+    </header>
+
+    <div class="note glass reveal" role="note">
+      <strong>A Few Words About My Work.</strong>
+        A collection of thoughtful words from people who have been part of my
+  journey, shared ideas, and creative collaborations.
+    </div>
+
+    <ul class="testimonial-grid">
+      <li class="testimonial glass reveal" data-reveal-delay="0">
+        <span class="testimonial__quote" aria-hidden="true">&ldquo;</span>
+        <p class="testimonial__text">Sahil is genuinely interested in design and always tries to improve. I liked how he took feedback and worked on the small details.</p>
+<strong></strong>
+<em></em></p>
+        <div class="testimonial__person">
+          <span class="testimonial__avatar" aria-hidden="true">?</span>
+          <span>
+            <strong>Rahul Sharma</strong>
+            <em>Design Mentor</em>
+          </span>
+        </div>
+      </li>
+      <li class="testimonial glass reveal" data-reveal-delay="80">
+        <span class="testimonial__quote" aria-hidden="true">&ldquo;</span>
+        <p class="testimonial__text">I liked the way Sahil understood what I wanted and turned it into a design.
+  He was open to suggestions and made the changes without any hassle.</p>
+        <div class="testimonial__person">
+          <span class="testimonial__avatar" aria-hidden="true">?</span>
+          <span>
+            <strong>Neha Sutar</strong>
+            <em>Website Project Client</em>
+          </span>
+        </div>
+      </li>
+      <li class="testimonial glass reveal" data-reveal-delay="160">
+        <span class="testimonial__quote" aria-hidden="true">&ldquo;</span>
+        <p class="testimonial__text">  Working with Sahil was a great experience. He brings fresh ideas,
+  communicates clearly, and always focuses on creating meaningful designs.</p>
+        <div class="testimonial__person">
+          <span class="testimonial__avatar" aria-hidden="true">?</span>
+          <span>
+            <strong>Priya Patel</strong>
+            <em>Frontend Developer</em>
+          </span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact__shell glass">
+      <span class="contact__glow" aria-hidden="true"></span>
+
+      <div class="contact__grid">
+        <div class="contact__intro">
+          <p class="eyebrow reveal"><span aria-hidden="true">&#10022;</span> Contact</p>
+          <h2 class="h2 reveal" data-reveal-delay="60">Have a project or <span class="grad">opportunity</span> in mind?</h2>
+          <p class="contact__lead reveal" data-reveal-delay="120">Let's connect and create something meaningful together.</p>
+
+          <ul class="contact__list reveal" data-reveal-delay="180">
+            <!-- CONTACT: replace the placeholder values below with your real details -->
+            <li>
+              <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+              <span><em>Email</em><a href="mailto:your.email@example.com">sahilfarukshaikh01@gmail.com</a></span>
+            </li>
+            <li>
+            
+<span class="contact__ico" aria-hidden="true">
+  <svg viewBox="0 0 24 24">
+    <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05A4.2 4.2 0 0 1 17.5 8.7c3 0 3.5 1.95 3.5 4.5V21h-4v-6.3c0-1.5-.03-3.45-2.1-3.45-2.1 0-2.4 1.64-2.4 3.34V21h-3.5V9Z" fill="currentColor" stroke="none"/>
+  </svg>
+</span>
+
+<span>
+  <em>LinkedIn</em>
+  <a href="https://www.linkedin.com/in/sahil-shaikh-4571782b5/"
+    target="_blank"
+    rel="noopener noreferrer">
+    Sahil Shaikh
+  </a>
+</span>
+
+            </li>
+            <li>
+              <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.35 4.7-4.58 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor" stroke="none"/></svg></span>
+              <span><em>GitHub</em><a href="https://github.com/sahilfarukshaikh01-hub"
+                target="_blank"
+    rel="noopener noreferrer"
+    >sahilfarukshaikh01</a></span>
+            </li>
+            <li>
+              <span class="contact__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+              <span><em>Location</em><a href="#" tabindex="-1" aria-disabled="true" class="is-static">Pune, India</a></span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal" id="contactForm" novalidate data-reveal-delay="120">
+          <div class="field">
+            <label for="cname">Name</label>
+            <input type="text" id="cname" name="name" placeholder="Your full name" autocomplete="name" required minlength="2" aria-describedby="err-cname">
+            <p class="field__error" id="err-cname" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="cemail">Email</label>
+            <input type="email" id="cemail" name="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="err-cemail">
+            <p class="field__error" id="err-cemail" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="csubject">Subject</label>
+            <input type="text" id="csubject" name="subject" placeholder="What is this about?" required minlength="3" aria-describedby="err-csubject">
+            <p class="field__error" id="err-csubject" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="cmessage">Message</label>
+            <textarea id="cmessage" name="message" rows="5" placeholder="Tell me a little about the role or project…" required minlength="10" aria-describedby="err-cmessage"></textarea>
+            <p class="field__error" id="err-cmessage" role="alert"></p>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block" id="submitBtn">
+            <span class="btn__label">Send Message</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg>
+          </button>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a class="nav__logo" href="#hero">
+        <span class="nav__logo-spark" aria-hidden="true">&#10022;</span>
+        <span class="nav__logo-text">Sahil<span class="dot">.</span></span>
+      </a>
+      <p class="footer__tag">Designed with creativity. Built with purpose.</p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#journey">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <ul class="socials socials--sm" aria-label="Social profiles">
+      <li><a href="#" aria-label="LinkedIn" data-placeholder-link><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05A4.2 4.2 0 0 1 17.5 8.7c3 0 3.5 1.95 3.5 4.5V21h-4v-6.3c0-1.5-.03-3.45-2.1-3.45-2.1 0-2.4 1.64-2.4 3.34V21h-3.5V9Z" fill="currentColor" stroke="none"/></svg></a></li>
+      <li><a href="#" aria-label="GitHub" data-placeholder-link><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.35 4.7-4.58 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor" stroke="none"/></svg></a></li>
+      <li><a href="#" aria-label="Behance" data-placeholder-link><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6.3c2.6 0 4 1.1 4 3.1 0 1.3-.66 2.2-1.8 2.7 1.5.42 2.4 1.5 2.4 3.1 0 2.3-1.7 3.6-4.5 3.6H2V5Zm3 4.9h2.6c1 0 1.6-.45 1.6-1.3S8.6 7.4 7.6 7.4H5v2.5Zm0 5.2h2.9c1.2 0 1.8-.5 1.8-1.5s-.63-1.5-1.86-1.5H5v3Zm12.9-7.2c2.7 0 4.3 1.9 4.3 4.7v.7h-6.1c.1 1.3.9 2.1 2.1 2.1.86 0 1.5-.36 1.8-1h2.1c-.42 1.8-1.9 2.9-3.9 2.9-2.7 0-4.4-1.8-4.4-4.7 0-2.8 1.7-4.7 4.1-4.7Zm-1.8 3.8h3.8c-.15-1.1-.84-1.8-1.9-1.8-1 0-1.7.66-1.9 1.8ZM15.5 5.3h5.3v1.5h-5.3V5.3Z" fill="currentColor" stroke="none"/></svg></a></li>
+      <li><a href="#" aria-label="Instagram" data-placeholder-link><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></li>
+    </ul>
+  </div>
+
+  <div class="container footer__base">
+    <p>&copy; <span id="year">2026</span> Sahil Faruk Shaikh. All rights reserved.</p>
+    <p class="footer__built">Built with HTML, CSS &amp; JavaScript.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840" role="img" aria-label="Real estate website preview placeholder">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1430"/>
+      <stop offset="1" stop-color="#110D21"/>
+    </linearGradient>
+    <linearGradient id="p2acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#B18CFF"/>
+    </linearGradient>
+    <linearGradient id="p2img" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B2F63"/>
+      <stop offset="1" stop-color="#241C42"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="840" fill="url(#p2bg)"/>
+
+  <!-- top bar -->
+  <rect x="0" y="0" width="1200" height="92" fill="rgba(255,255,255,0.04)"/>
+  <rect x="80" y="38" width="120" height="16" rx="8" fill="rgba(255,255,255,0.6)"/>
+  <g fill="rgba(255,255,255,0.26)">
+    <rect x="300" y="40" width="60" height="12" rx="6"/>
+    <rect x="382" y="40" width="74" height="12" rx="6"/>
+    <rect x="478" y="40" width="56" height="12" rx="6"/>
+  </g>
+  <rect x="1010" y="28" width="110" height="36" rx="18" fill="url(#p2acc)" opacity="0.85"/>
+
+  <!-- search / filter bar -->
+  <rect x="80" y="140" width="1040" height="86" rx="18" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="112" y="170" width="250" height="26" rx="13" fill="rgba(255,255,255,0.14)"/>
+  <rect x="396" y="170" width="170" height="26" rx="13" fill="rgba(255,255,255,0.1)"/>
+  <rect x="600" y="170" width="170" height="26" rx="13" fill="rgba(255,255,255,0.1)"/>
+  <rect x="804" y="170" width="140" height="26" rx="13" fill="rgba(255,255,255,0.1)"/>
+  <rect x="972" y="160" width="124" height="46" rx="23" fill="url(#p2acc)"/>
+
+  <!-- listing cards -->
+  <g>
+    <rect x="80" y="270" width="330" height="400" rx="22" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="100" y="290" width="290" height="190" rx="14" fill="url(#p2img)"/>
+    <path d="M160 440l56-58 44 46 32-32 48 50H160Z" fill="rgba(177,140,255,0.45)"/>
+    <circle cx="340" cy="330" r="16" fill="rgba(255,255,255,0.18)"/>
+    <rect x="100" y="506" width="120" height="22" rx="11" fill="url(#p2acc)" opacity="0.9"/>
+    <rect x="100" y="546" width="220" height="14" rx="7" fill="rgba(255,255,255,0.5)"/>
+    <rect x="100" y="574" width="160" height="12" rx="6" fill="rgba(255,255,255,0.22)"/>
+    <g fill="rgba(255,255,255,0.14)">
+      <rect x="100" y="614" width="80" height="26" rx="13"/>
+      <rect x="192" y="614" width="80" height="26" rx="13"/>
+      <rect x="284" y="614" width="80" height="26" rx="13"/>
+    </g>
+  </g>
+  <g>
+    <rect x="435" y="270" width="330" height="400" rx="22" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="455" y="290" width="290" height="190" rx="14" fill="url(#p2img)"/>
+    <path d="M515 440l56-58 44 46 32-32 48 50H515Z" fill="rgba(177,140,255,0.35)"/>
+    <circle cx="695" cy="330" r="16" fill="rgba(255,255,255,0.18)"/>
+    <rect x="455" y="506" width="120" height="22" rx="11" fill="url(#p2acc)" opacity="0.9"/>
+    <rect x="455" y="546" width="220" height="14" rx="7" fill="rgba(255,255,255,0.5)"/>
+    <rect x="455" y="574" width="160" height="12" rx="6" fill="rgba(255,255,255,0.22)"/>
+    <g fill="rgba(255,255,255,0.14)">
+      <rect x="455" y="614" width="80" height="26" rx="13"/>
+      <rect x="547" y="614" width="80" height="26" rx="13"/>
+      <rect x="639" y="614" width="80" height="26" rx="13"/>
+    </g>
+  </g>
+  <g>
+    <rect x="790" y="270" width="330" height="400" rx="22" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="810" y="290" width="290" height="190" rx="14" fill="url(#p2img)"/>
+    <path d="M870 440l56-58 44 46 32-32 48 50H870Z" fill="rgba(177,140,255,0.28)"/>
+    <circle cx="1050" cy="330" r="16" fill="rgba(255,255,255,0.18)"/>
+    <rect x="810" y="506" width="120" height="22" rx="11" fill="url(#p2acc)" opacity="0.9"/>
+    <rect x="810" y="546" width="220" height="14" rx="7" fill="rgba(255,255,255,0.5)"/>
+    <rect x="810" y="574" width="160" height="12" rx="6" fill="rgba(255,255,255,0.22)"/>
+    <g fill="rgba(255,255,255,0.14)">
+      <rect x="810" y="614" width="80" height="26" rx="13"/>
+      <rect x="902" y="614" width="80" height="26" rx="13"/>
+      <rect x="994" y="614" width="80" height="26" rx="13"/>
+    </g>
+  </g>
+  <text x="600" y="760" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="18" fill="rgba(255,255,255,0.3)" letter-spacing="2">PROJECT PREVIEW PLACEHOLDER</text>
+</svg>

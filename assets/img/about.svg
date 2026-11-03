@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 680" width="560" height="680" role="img" aria-label="About portrait placeholder">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241C3E"/>
+      <stop offset="1" stop-color="#15102A"/>
+    </linearGradient>
+    <linearGradient id="afig" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C3A6FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7C4DEF" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="680" fill="url(#abg)"/>
+  <g opacity="0.5" stroke="rgba(255,255,255,0.08)" stroke-width="1">
+    <path d="M0 120h560M0 260h560M0 400h560M0 540h560M140 0v680M280 0v680M420 0v680"/>
+  </g>
+  <g fill="url(#afig)">
+    <circle cx="280" cy="252" r="104"/>
+    <path d="M280 382c110 0 194 78 206 186 2 22-15 39-37 39H111c-22 0-39-17-37-39C86 460 170 382 280 382Z"/>
+  </g>
+  <text x="280" y="632" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="19" fill="rgba(255,255,255,0.4)" letter-spacing="1.4">REPLACE WITH YOUR PHOTO</text>
+</svg>

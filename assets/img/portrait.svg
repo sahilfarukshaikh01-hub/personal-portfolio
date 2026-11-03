@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A2047"/>
+      <stop offset="0.55" stop-color="#1B1530"/>
+      <stop offset="1" stop-color="#140F26"/>
+    </linearGradient>
+    <linearGradient id="pfig" x1="0.2" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#B18CFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="0.5" cy="0.32" r="0.6">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#pbg)"/>
+  <circle cx="320" cy="260" r="300" fill="url(#pglow)"/>
+  <g fill="url(#pfig)">
+    <circle cx="320" cy="282" r="118"/>
+    <path d="M320 428c124 0 218 86 232 206 3 26-17 46-43 46H131c-26 0-46-20-43-46C102 514 196 428 320 428Z"/>
+  </g>
+  <g fill="none" stroke="rgba(255,255,255,0.14)">
+    <circle cx="320" cy="300" r="240"/>
+    <circle cx="320" cy="300" r="300"/>
+  </g>
+  <text x="320" y="742" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="22" fill="rgba(255,255,255,0.42)" letter-spacing="1.5">REPLACE WITH YOUR PHOTO</text>
+</svg>
