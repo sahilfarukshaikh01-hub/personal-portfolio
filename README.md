@@ -16,8 +16,8 @@ npm start
 # open http://localhost:3000
 ```
 
-Opening `index.html` directly or using a static-only server will not send mail. Deploy on a
-Node-capable host and configure the environment variables there.
+Opening `index.html` directly or using a static-only server will not send mail. For local use,
+run the Node server above. Netlify uses the included serverless function instead of `server.js`.
 
 ---
 
@@ -213,8 +213,10 @@ git push -u origin main
 # → repo Settings → Pages → Source: main / root
 ```
 
-**Netlify / Vercel** — drag the folder onto their dashboard. Done. Both serve `404.html`
-automatically for unknown routes.
+**Netlify** — connect this project through Git or deploy it with Netlify CLI so the build can
+include `netlify/functions/contact.js`. Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`,
+`MAIL_TO`, and optionally `MAIL_FROM` in the Netlify site's environment variables, then deploy
+again. A drag-and-drop static deploy does not run the Express server or package this function.
 
 ### Before you ship
 
