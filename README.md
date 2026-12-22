@@ -1,28 +1,23 @@
 # Sahil Faruk Shaikh — Portfolio
 
-A premium dark-themed personal portfolio built with **plain HTML, CSS and JavaScript** — no
-frameworks, no build step, no `npm install`. Open `index.html` and it runs.
+A premium dark-themed personal portfolio built with HTML, CSS, JavaScript, and a small Node.js
+server for contact form email delivery.
 
 ---
 
 ## 1. Run it
 
-**Easiest:** double-click `index.html`.
-
-**Better (recommended)** — run a tiny local server so paths and the 404 page behave exactly
-like they will in production:
+Run the Node server so the contact form API is available:
 
 ```bash
-# Python 3 (already on most machines)
-cd sahil-portfolio
-python -m http.server 5500
-# → open http://localhost:5500
-
-# or Node
-npx serve .
-
-# or VS Code: install "Live Server", right-click index.html → Open with Live Server
+npm install
+Copy-Item .env.example .env
+npm start
+# open http://localhost:3000
 ```
+
+Opening `index.html` directly or using a static-only server will not send mail. Deploy on a
+Node-capable host and configure the environment variables there.
 
 ---
 
@@ -63,7 +58,7 @@ brackets — they mark every spot.
 | **Email address** | `#contact` section | `<!-- CONTACT -->` |
 | **LinkedIn / GitHub / Behance / Instagram URLs** | hero, contact, footer, mobile menu | `<!-- SOCIAL -->` and `data-placeholder-link` |
 | **Resume PDF** | `assets/files/` | `<!-- RESUME -->` |
-| **"View Project" / "View Case Study" links** | each `.project__actions` | `<!-- LINK -->` |
+| **"View Project" links** | each `.project__actions` | `<!-- LINK -->` |
 | **Testimonials** | `#testimonials` section | square brackets `[ … ]` |
 | **Canonical / OG URL** | `<head>` | `https://example.com/` |
 
@@ -101,59 +96,21 @@ no fake quotes. Two honest options:
 
 ## 4. Making the contact form send
 
-Right now the form **validates fully in the browser but sends nothing** — and it says so
-honestly on screen rather than pretending. Pick one of these to make it live.
+Copy `.env.example` to `.env` and set the SMTP settings. `.env` is ignored by Git; keep
+credentials private. Set these variables locally and in your Node host's environment settings:
 
-### Option A — Formspree (no backend, ~2 minutes)
+| Variable | Purpose |
+|---|---|
+| `PORT` | HTTP port (defaults to `3000`) |
+| `SMTP_HOST` | SMTP server hostname from your provider |
+| `SMTP_PORT` | SMTP port, commonly `587` or `465` |
+| `SMTP_USER` | SMTP login username, often the mailbox address |
+| `SMTP_PASS` | SMTP password or provider generated app password |
+| `MAIL_TO` | Inbox that receives the contact messages |
+| `MAIL_FROM` | Sender address accepted by the SMTP provider; defaults to `SMTP_USER` |
 
-1. Sign up at [formspree.io](https://formspree.io), create a form, copy your endpoint ID.
-2. In `assets/js/main.js`, find **section 12 → the commented block** and replace the
-   placeholder `setTimeout(...)` block with:
-
-```js
-submit.classList.add('is-busy');
-setStatus('Sending…', null);
-
-fetch('https://formspree.io/f/YOUR_FORM_ID', {
-  method: 'POST',
-  headers: { Accept: 'application/json' },
-  body: new FormData(form)
-})
-  .then((r) => {
-    if (!r.ok) throw new Error('bad response');
-    form.reset();
-    setStatus('Thanks! Your message has been sent — I\'ll reply soon.', 'is-ok');
-  })
-  .catch(() => setStatus('Something went wrong. Please email me directly instead.', 'is-bad'))
-  .finally(() => submit.classList.remove('is-busy'));
-```
-
-### Option B — EmailJS
-
-Add their SDK in `index.html` before `main.js`, then call
-`emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form, PUBLIC_KEY)` in the same spot, with the same
-`.then` / `.catch` / `.finally` shape as above.
-
-### Option C — Netlify Forms (if hosting on Netlify)
-
-Add `netlify` and a honeypot to the form tag and let Netlify handle it — no JS needed:
-
-```html
-<form class="contact__form" id="contactForm" name="contact" method="POST"
-      data-netlify="true" netlify-honeypot="bot-field">
-  <input type="hidden" name="bot-field">
-  ...
-```
-
-Then remove the `e.preventDefault()` line in section 12 so the browser submits normally.
-
-### Option D — mailto fallback (zero setup)
-
-Swap the submit button for a plain link:
-
-```html
-<a class="btn btn--primary btn--block" href="mailto:your.email@example.com">Email Me</a>
-```
+For Gmail, enable 2-Step Verification and use a Google App Password as `SMTP_PASS`. Use
+your provider's SMTP host, port, and app-password instructions for other mail services.
 
 ---
 
@@ -266,7 +223,7 @@ automatically for unknown routes.
 - [ ] Drop your resume PDF into `assets/files/`
 - [ ] Add real project links, or remove the buttons
 - [ ] Fill or delete the testimonials section
-- [ ] Connect the contact form (section 4 above)
+- [ ] Configure the SMTP environment variables (section 4 above)
 - [ ] Update the canonical and `og:url` in `<head>`
 - [ ] Test on a real phone, not just a resized browser window
 - [ ] Run Lighthouse — it should score well out of the box

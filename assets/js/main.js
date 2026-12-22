@@ -416,9 +416,9 @@
   (function contactForm() {
     const form = $('#contactForm');
     if (!form) return;
+    form.noValidate = true;
 
     const status = $('#formStatus');
-    const submit = $('#submitBtn');
 
     const rules = {
       name: {
@@ -475,48 +475,41 @@
       if (kind) status.classList.add(kind);
     }
 
-    form.addEventListener('submit', (e) => {
+    const submit = form.querySelector('button[type="submit"]');
+    const endpoint = form.action;
+
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (submit.disabled) return;
 
-      let firstBad = null;
-      inputs.forEach((input) => {
-        if (!validate(input) && !firstBad) firstBad = input;
-      });
-
+      const firstBad = inputs.filter((input) => !validate(input))[0];
       if (firstBad) {
         setStatus('Please fix the highlighted fields and try again.', 'is-bad');
         firstBad.focus();
         return;
       }
 
-      /* ------------------------------------------------------------------
-         NO BACKEND CONNECTED YET.
-         The form validates, but nothing is sent anywhere. To make it live,
-         see README.md → "Making the contact form send". Then replace the
-         block below with your real fetch() call, e.g.:
+      submit.disabled = true;
+      setStatus('Sending your message...', null);
 
-         submit.classList.add('is-busy');
-         fetch('https://formspree.io/f/YOUR_ID', {
-           method: 'POST',
-           headers: { Accept: 'application/json' },
-           body: new FormData(form)
-         })
-           .then((r) => { if (!r.ok) throw new Error(); form.reset();
-             setStatus('Thanks! Your message has been sent.', 'is-ok'); })
-           .catch(() => setStatus('Something went wrong. Please email me instead.', 'is-bad'))
-           .finally(() => submit.classList.remove('is-busy'));
-      ------------------------------------------------------------------ */
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(Object.fromEntries(new FormData(form).entries()))
+        });
+        const result = await response.json();
+        if (!response.ok || result.success !== true) {
+          throw new Error(result.error || 'Message could not be sent');
+        }
 
-      submit && submit.classList.add('is-busy');
-      setStatus('Checking your details…', null);
-
-      setTimeout(() => {
-        submit && submit.classList.remove('is-busy');
-        setStatus(
-          'All fields look good — but no email service is connected yet, so nothing was sent. See README.md to hook one up.',
-          'is-bad'
-        );
-      }, 700);
+        form.reset();
+        setStatus('Thanks! Your message was sent.', 'is-ok');
+      } catch (error) {
+        setStatus(error.message || 'Could not send your message. Please try again or email me directly at sahilfarukshaikh01@gmail.com.', 'is-bad');
+      } finally {
+        submit.disabled = false;
+      }
     });
   })();
 
